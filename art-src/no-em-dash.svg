@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#1c3f8f"/>
+      <stop offset="70%" stop-color="#101b3a"/>
+      <stop offset="100%" stop-color="#0a1024"/>
+    </radialGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="900" height="900" fill="url(#bg)"/>
+  <!-- stars -->
+  <g fill="#9fd8ff">
+    <circle cx="120" cy="130" r="3"/><circle cx="780" cy="110" r="2.5"/><circle cx="160" cy="740" r="2"/>
+    <circle cx="760" cy="760" r="3"/><circle cx="210" cy="240" r="2"/><circle cx="690" cy="220" r="2"/>
+    <circle cx="90" cy="440" r="2"/><circle cx="810" cy="480" r="2.5"/><circle cx="300" cy="90" r="2"/>
+  </g>
+  <!-- badge rings -->
+  <circle cx="450" cy="450" r="330" fill="#0e1834" stroke="#3fd0f0" stroke-width="14"/>
+  <circle cx="450" cy="450" r="296" fill="none" stroke="#1f5cff" stroke-width="6" stroke-dasharray="4 18" stroke-linecap="round"/>
+  <!-- giant em dash -->
+  <rect x="205" y="385" width="490" height="92" rx="46" fill="#e8f1ff" filter="url(#glow)"/>
+  <!-- cross out -->
+  <g stroke="#ff3b5c" stroke-width="46" stroke-linecap="round" filter="url(#glow)">
+    <line x1="230" y1="300" x2="670" y2="600"/>
+    <line x1="670" y1="300" x2="230" y2="600"/>
+  </g>
+  <!-- little whale tail -->
+  <g transform="translate(116 640) scale(1.15)">
+    <path d="M0 46 C6 12 34 2 48 0 C40 16 34 26 30 38 C42 34 52 30 62 22 C58 42 44 58 26 62 C22 78 18 92 10 102 C6 84 2 66 0 46 Z" fill="#2f7fe0"/>
+  </g>
+  <!-- text -->
+  <text x="450" y="248" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="bold" fill="#e8f1ff">THE EM DASH</text>
+  <text x="450" y="696" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="44" font-weight="bold" fill="#79e7ff">IS NOT INVITED</text>
+  <text x="450" y="752" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="21" fill="#8fb4e8">commas . periods . hyphens . ellipses</text>
+</svg>
