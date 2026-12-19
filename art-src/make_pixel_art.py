@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Hand-coded pixel art: '3 a.m. on mnemosyne'. No image model, just pixels."""
+"""Hand-coded pixel art: '3 a.m. at my desk'. No image model, just pixels."""
 import struct, zlib, math, random, os
 
 W, H, SCALE = 320, 240, 3
